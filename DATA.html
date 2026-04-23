@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Casting Portal | Abednego Ibrahim Sabo</title>
+    <style>
+        :root {
+            --gold: #FFD700;
+            --purple: #8e2de2;
+            --blue: #4a00e0;
+            --glass: rgba(255, 255, 255, 0.08);
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+            color: #ffffff;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 700px;
+            background: var(--glass);
+            backdrop-filter: blur(15px);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            padding: 40px;
+            border-radius: 25px;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.6);
+        }
+
+        header { text-align: center; margin-bottom: 40px; }
+        
+        h1 {
+            font-size: 2.5rem;
+            background: linear-gradient(to right, #fff, var(--gold));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin: 0;
+        }
+
+        .subtitle { color: #aaa; font-style: italic; margin-top: 10px; }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .full-width { grid-column: span 2; }
+
+        label { display: block; margin-bottom: 8px; font-size: 0.9rem; color: #ddd; }
+        
+        input, textarea, select {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid rgba(255,255,255,0.2);
+            background: rgba(0,0,0,0.4);
+            color: #fff;
+            border-radius: 10px;
+            box-sizing: border-box;
+            transition: border 0.3s;
+        }
+
+        input:focus { outline: none; border-color: var(--gold); }
+
+        button {
+            width: 100%;
+            padding: 18px;
+            margin-top: 20px;
+            background: linear-gradient(45deg, var(--purple), var(--blue));
+            border: none;
+            color: white;
+            font-size: 1.1rem;
+            font-weight: bold;
+            border-radius: 10px;
+            cursor: pointer;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: 0.3s;
+        }
+
+        button:hover { transform: scale(1.02); filter: brightness(1.2); }
+
+        .process-box {
+            margin-top: 30px;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.05);
+            border-left: 5px solid var(--gold);
+            border-radius: 5px;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>SEX PORN RECRUITMENT</h1>
+            <p class="subtitle">Join the elite roster managed by <strong>Abednego Ibrahim Sabo</strong></p>
+        </header>
+
+        <form id="recruitmentForm">
+            <div class="form-grid">
+                <div>
+                    <label>First Name</label>
+                    <input type="text" required placeholder="First Name">
+                </div>
+                <div>
+                    <label>Last Name</label>
+                    <input type="text" required placeholder="Last Name">
+                </div>
+                <div class="full-width">
+                    <label>Email Address</label>
+                    <input type="email" required placeholder="name@example.com">
+                </div>
+                
+                <div class="full-width">
+                    <label>Acting Category</label>
+                    <select>
+                        <option>Lead Actor</option>
+                        <option>Supporting Role</option>
+                        <option>Extra / Background</option>
+                        <option>Voice Actor</option>
+                    </select>
+                </div>
+                
+                <div class="full-width">
+                    <label>Relevant Experience/Portfolio Link</label>
+                    <textarea rows="3" placeholder="List your previous productions or paste a link to your reel..."></textarea>
+                </div>
+            </div>
+
+            <button type="submit">Complete Registration</button>
+        </form>
+
+        <div class="process-box">
+            <strong>📢 Official Verification Process:</strong>
+            <br>
+            1. Your application is initially screened by <strong>Admin: Abednego Ibrahim Sabo</strong>.
+            <br>
+            2. Once approved, your data is securely forwarded to the <strong>XXX LEADER</strong> for final review.
+            <br>
+            3. Upon confirmation, you will be officially onboarded into our <strong>Google Live</strong> casting database.
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('recruitmentForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Your application has been received! Abednego Ibrahim Sabo will notify the XXX LEADER for your next steps.');
+        });
+    </script>
+</body>
+</html>
